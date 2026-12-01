@@ -759,6 +759,7 @@
 *://*.azcatholictribune.com/*
 *://*.azumanga.fandom.com/wiki/*
 *://*.azur-lane.fandom.com/wiki/*
+*://*.b3313.fandom.com/wiki/*
 *://*.b7xe.com/*
 *://*.baba100.com/*
 *://*.background.lol/*
@@ -1056,6 +1057,7 @@
 *://*.buildabear.fandom.com/wiki/*
 *://*.builderment.fandom.com/*
 *://*.buildwiki.ru/*
+*://*.bungo-stray-dogs.fandom.com/fr/wiki/*
 *://*.burlingtonreporter.com/*
 *://*.burlingtonreview.com/*
 *://*.bushini.de/*
@@ -2142,6 +2144,7 @@
 *://*.emailconverts.info/*
 *://*.emailtriager.com/*
 *://*.ember-knights-game.fandom.com/*
+*://*.emberward.fandom.com/wiki/*
 *://*.embolden.co/*
 *://*.emeraldcoasttimes.com/*
 *://*.emirates247.com/*
@@ -3062,6 +3065,7 @@
 *://*.hyperrogue.fandom.com/wiki/*
 *://*.hypic.app/*
 *://*.hypixel-skyblock.fandom.com/wiki/*
+*://*.hypixel.fandom.com/wiki/*
 *://*.hypnospace.fandom.com/*
 *://*.hypotenuse.ai/*
 *://*.hytale-game.fandom.com/wiki/*
@@ -3490,6 +3494,7 @@
 *://*.kaiju-no-8.fandom.com/*
 *://*.kairosoft.fandom.com/*
 *://*.kairosptu.fandom.com/*
+*://*.kaiserreich.fandom.com/wiki/*
 *://*.kaitianqi.com/*
 *://*.kajiwoto.ai/*
 *://*.kakobrain.com/*
@@ -3821,6 +3826,7 @@
 *://*.love-bullet.fandom.com/wiki/*
 *://*.lovebrush-chronicles.fandom.com/*
 *://*.lovelines.xyz/*
+*://*.lovenikki.fandom.com/wiki/*
 *://*.loverse.ai/*
 *://*.lovo.ai/*
 *://*.lowedeltanews.com/*
@@ -3986,6 +3992,7 @@
 *://*.medium.com/mlearning-ai/*
 *://*.meetagainss.com/*
 *://*.meeting.ai/*
+*://*.meettheresidents.fandom.com/wiki/*
 *://*.meforum.org/*
 *://*.megabonk.fandom.com/wiki/*
 *://*.megaman.fandom.com/*
@@ -4157,6 +4164,7 @@
 *://*.monroenynews.com/*
 *://*.monroereview.com/*
 *://*.monster-prom.fandom.com/*
+*://*.monster-sanctuary.fandom.com/wiki/*
 *://*.monsternevercry.fandom.com/*
 *://*.monsters-and-memories.fandom.com/wiki/*
 *://*.montepozuelo.com/*
@@ -4184,6 +4192,7 @@
 *://*.movervip.com/*
 *://*.movgod.com/*
 *://*.moviemaker.minitool.com/*
+*://*.moviestarplanet.fandom.com/wiki/*
 *://*.mp3-land.com/*
 *://*.mqjnni.co/*
 *://*.mr-love-queens-choice.fandom.com/wiki/*
@@ -4611,6 +4620,7 @@
 *://*.oartheir.com/*
 *://*.oathbreakersvr.fandom.com/wiki/*
 *://*.obby.fandom.com/wiki/*
+*://*.obeliskminer.fandom.com/wiki/*
 *://*.obey-me.fandom.com/wiki/*
 *://*.objectivist.co/*
 *://*.oblivionremastered.wiki.fextralife.com/*
@@ -6409,6 +6419,7 @@
 *://*.tardis.fandom.com/zh/wiki/*
 *://*.tarinaka.com/*
 *://*.tarpits.org/*
+*://*.taskmaster.fandom.com/wiki/*
 *://*.tasnimnews.com/*
 *://*.tass.com/*
 *://*.tattoosgenerator.ai/*

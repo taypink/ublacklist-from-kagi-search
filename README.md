@@ -25,7 +25,7 @@ A serverless, automated **uBlacklist** filter ruleset powered by GitHub Actions.
 | name | URL | Description | Status |
 | --- | --- | --- | --- |
 | uBlock-Origin-dev-filter | [global.txt](https://raw.githubusercontent.com/quenhus/uBlock-Origin-dev-filter/main/dist/other_format/uBlacklist/global.txt) | 屏蔽机翻 GitHub、Stack Overflow | ❌ Possibly unmaintained (2025-04) |
-| TMW BL wikifarms | [wikifarms.all.txt](https://raw.githubusercontent.com/codeshell/blocklists/main/by-format/ublacklist/wikifarms.all.txt) | wiki.gg、Indie Wiki Buddy 信任的 wiki 站点 | ✅ Active (2026-11) |
+| TMW BL wikifarms | [wikifarms.all.txt](https://raw.githubusercontent.com/codeshell/blocklists/main/by-format/ublacklist/wikifarms.all.txt) | wiki.gg、Indie Wiki Buddy 信任的 wiki 站点 | ✅ Active (2026-12) |
 | Conspiracy Media blacklist | [ublacklist-conspiracy-media-full.txt](https://raw.githubusercontent.com/RubenKelevra/ublacklist_conspiracy/refs/heads/master/ublacklist-conspiracy-media-full.txt) | 屏蔽大多数阴谋论媒体网站（地平说、反疫苗等） | ❌ Possibly unmaintained (2025-02) |
 | ublacklist_fakenews | [ublacklist-fakenews-media-full.txt](https://raw.githubusercontent.com/RubenKelevra/ublacklist_fakenews/refs/heads/master/ublacklist-fakenews-media-full.txt) | 屏蔽大多数已知的假新闻与内容农场媒体 | ❌ Possibly unmaintained (2025-02) |
 | Google-Chinese-Results-Blocklist | [uBlacklist_subscription.txt](https://raw.githubusercontent.com/cobaltdisco/Google-Chinese-Results-Blocklist/master/uBlacklist_subscription.txt) | 屏蔽百家号、CSDN 及云厂商采集站 | ✅ Active (2026-03) |
